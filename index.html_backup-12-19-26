@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Henry.x64</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 650px;
+            width: 90%;
+            padding: 20px 40px;
+            box-sizing: border-box;
+            text-align: left;
+        }
+        h1 {
+            font-size: 1.75rem; /* Decreased from 2rem */
+            margin-bottom: 30px;
+            font-weight: normal;
+            font-family: 'Courier New', Courier, monospace;
+            display: block;
+            width: 100%;
+            padding: 0;
+            border-bottom: 1px solid #666666 !important;
+        }
+        .section {
+            /* Reduced general margin-bottom for tighter grouping */
+            margin-bottom: 20px; 
+            font-family: 'Courier New', Courier, monospace;
+            text-align: left;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            color: #cccccc;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+            cursor: pointer;
+        }
+        .content {
+            background-color: #0d1218; /* Dark blue tint */
+            padding: 6px 6px;
+            border-radius: 2px;
+            font-size: 0.85rem;
+            white-space: pre-wrap;
+            word-break: break-all;
+            cursor: pointer;
+            position: relative;
+        }
+        /* Make the entire content clickable */
+        .content:hover {
+            background-color: #121a24;
+        }
+        /* Notification for copy action - MODIFIED STYLES HERE */
+        .copy-notification {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #000000; /* Black background */
+            color: #ffffff; /* White text */
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-weight: bold;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+            pointer-events: none;
+        }
+        .copy-notification.show {
+            opacity: 1;
+        }
+        a {
+            color: #e0e0e0;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body >
+    <div class="container">
+        <h1>Henry.x64</h1>
+        <!-- HOMEPAGE (.ONION) SECTION (NEW ADDITION) -->
+        <div class="section">
+            <label for="homepage">Homepage (.onion):</label>
+            <div class="content" onclick="copyText(this)"><a href="http://henryx64gd5krftf5soqnmebd7sibampyksoqrdujcduksoj7jrkepqd.onion" target="_blank" rel="noopener noreferrer">henryx64gd5krftf5soqnmebd7sibampyksoqrdujcduksoj7jrkepqd.onion</a></div>
+        </div>
+        <!-- SimpleX Chat Section (Now first) -->
+        <div class="section">
+            <label for="simplex">SimpleX Chat:</label>
+            <div class="content" onclick="copyText(this)"><a href="https://smp19.simplex.im/g#oPC4ufNCuNO7EOk-lx68GFimv15BYBxiFccwRmWCsDE" target="_blank" rel="noopener noreferrer">https://smp19.simplex.im/g#oPC4ufNCuNO7EOk-lx68GFimv15BYBxiFccwRmWCsDE</a></div>
+        </div>
+        <!-- Signal Chat Section -->
+        <div class="section">
+            <label for="signal">Signal Chat:</label>
+            <div class="content" onclick="copyText(this)"><a href="https://signal.me/#eu/1VuW1ePXObBOoqsiM5md3oD-4INI_cI8aIaSrT3aOU4pca_G--RKnovnREnrakYa" target="_blank" rel="noopener noreferrer">https://signal.me/#eu/1VuW1ePXObBOoqsiM5md3oD-4INI_cI8aIaSrT3aOU4pca_G--RKnovnREnrakYa</a></div>
+        </div>
+        <!-- Email Section -->
+        <div class="section">
+            <label for="email">Email:</label>
+            <div class="content" onclick="copyText(this)"><a href="mailto:Henry.x64@protonmail.com">Henry.x64@protonmail.com</a></div>
+        </div>
+        <!-- AGE ENCRYPTION KEY SECTION -->
+        <div class="section age-key">
+            <label for="age_encryption">Age (preferred) | Post Quantum | Requires Age v1.3+:</label>
+            <div class="content" onclick="copyText(this)">age1pq16tezkr4es3e2cz232qxvm99ngu99qszp388sctaehjw26wqzzkkpgytn0ar3gww3scuddagwpeftms2nngnah3hprq7tjyc87wmsxzm2pg5pfpq00gv5zvtfc7tg30zfy4vrjukdu3kz2455nk38j5zt335xej8sqxqh3ug35jk9zpxrr8tejmrrlzgh2mpgeju3tpdhqzu5rg9kjztx7dqk0vuqpuggylc623wqxjapt2gg0lc9h9z4vlrn57dsq4r2fq3xlu3y8gu8n0ftr8mfasvuxx94fkz4nqurrgja5gftx5mfz54luj6jrjkxc3swq56v227aceg2wanvw5dkk9ha2qrugzcggvn02ufp0ly6tnzf26tezgv5e6tnhhzmfp3zwljg5t7ttfccr6v8q0vnlrkjqsse8pt5xuvmjuy4zc3vv9qxknpcex3zed9qaxurtpeusa73ep87wxx2chxmxjvkxkj59kjpjr4wjsjlzt8khtpl9lepdk5cgwqt2uzrmxprx422fddg98gz8g4w9r2m7drlnsq5wwpf88tyrl55jdmmuvawmw5zuauex2nje2ts5dhlssaeysyanh95aj2j2uzjn9ht7ajvjvyzdvp6s8cuwlp9cyy0d0xwjd9zwex8xqjy8yrzdjk42eqgkam8eudpjzc5p9mjrwzwjqgklas6sxak6kjxzgmrg6dat2rrzsa60lm3v9arxtus5p43wwsfy4qpmapq0pnu48a4kqwdfse6muppckgmnetcggtwrdtu2u7trffttwjfem2vpnsuyqefftxn4qm3hq5t9qnuwsx3h3rfq7ph46u2qwxvylj3q9kgcl0xgex3v3urpmpmze2swyldy256fxcr9tq58nt840qectfr0wd7j38fss4ky23qwafu4wlfj2mkejcvjs3ht8ft8jqcpn9pj58cv2urkqqa35vqv0arqfqy9vc2kwz5rwn5aqyq0wrzjlg7cwlsjulqrgk09jzf3kam340wn9757dl06c6jz6vx87meplch08sg6cvzn26h4zv80detjvugzppxsqqlx9pvfusypq8s5cqymwe0qxjle9z2f5s8pu2epru2txxw5n8ulk6fvpgjltrtpmchr2uq3f408xprgw3j4tpxxymnq2f3h2hl96ndnlkyygaypec9xc27k79ht7gykyw22a532dtt5353hj0p3wa9utdchkl3vckyjh46jal85pd5m4t4yp2j4ja7xakegkxqgs9kuadqfeh50ttw28ufkezuh9gdpn240ku33ldszhykmz8vuwjfxr6q922fjpvg4qwp42h077zsy9c5c4t40yefd209c3pchcny3nwp8l7n0j34ftpjd9r69yqaf9m2vjc2gf8eh8fexetp72m6w3yh8t5eyfayx3nncsepm426vug6evfm3p7j5n0cjy6zr6xtrl72hcn8jsha3zc3lzd4cwpcc8m9sfscf74hpjpv5z6hjwnmuvnn8lxys5lyyf6yggnyf5r2hxckg5d8kzpq9zpsg4avrxu7k92xpnsuvd323xhzagnedz37dvyu3w8z9fq94sxn8stnew4yq04qgpe3slyferu0px4gugyl996mrqcyh9yp0278qw8ea6c0d4t2vrah2mwxc7x4ks9kgek8vz2qtr7uvllqg5w5c6g02y4smaqfwv3yrhdsjd02axcpyjnv22z496nvgejzfn2sscy7uqs8pq2zacz2dkar2eaz2mz3qpe8ktmq2kgpelszq94s3jy2z9ptp9cr5u8n3evfd24w5syn4agaznzpm78cyv8w0y0u22dlwlrxksvvrfjv7gc6a62lnqs02a8shxl99kahjmu6t05he4e2htj37f62ep7x98ay2hxrhjn6p9wujprulxuxyderngkqglmj0yk8ys08yvf5</div >
+        </div >
+
+        <!-- START: NEW SSH FIELD INSERTION -->
+        <div class="section ssh-key">
+            <label for="ssh_key">SSH:</label>
+            <div class="content" onclick="copyText(this)">ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAZU//4ZLLqQt2BjI2fsYPh6Qsrsy0AtaxZC84GKzvmP Henry.x64</div>
+        </div>
+        <!-- END: NEW SSH FIELD INSERTION -->
+
+        <!-- PGP Key Section (Original) -->
+        <div class="section">
+            <label for="pgp">PGP:</label>
+            <div class="content" onclick="copyText(this)">F420D1C1F672E4C8EB86531224A2035AADA0DE3A</div>
+        </div>
+        <!-- New PGP Key Section (Added at the end of the page) -->
+        <div class="section content-key">
+            <div class="content" onclick="copyText(this)">-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+xjMEasgKbxYJKwYBBAHaRw8BAQdA7Zb+apK0n9m2Fki4RaQJTF4lhNGNut1V1rVm
+vl4f6+vCwBEEHxYKAIMFgmrICm8FiQWkj70DCwkHCRAkogNaraDeOkcUAAAAAAAe
+ACBzYWx0QG5vdGF0aW9ucy5zZXF1b2lhLXBncC5vcmdw9CgaP9Rw22bOHXCT2E3h
+BwV4CjZRQtGY6r8ix/TFwgMVCggCmwECHgkWIQT0INHB9nLkyOuGUxIkogNaraDe
+OgAAs7kA/js33tMFLK56Nz0rwCCJ+vQk2ipr4GTv0nXGQuj0QsHlAP9wZ1nr+NWq
+NGzbQ+HSgL6acK1N5YMagNiPTqbIsUJ9B80aPEhlbnJ5Lng2NEBwcm90b25tYWls
+LmNvbT7CwBEEExYKAIMFgmrICm8FiQWkj70DCwkHCRAkogNaraDeOkcUAAAAAAAe
+ACBzYWx0QG5vdGF0aW9ucy5zZXF1b2lhLXBncC5vcmfCG3xLeES7e905mihMh1sk
+s4kLYwNwTWWOJ6Q0oSRWhAMVCggCmwECHgkWIQT0INHB9nLkyOuGUxIkogNaraDe
+OgAAx7cBAP1ay8SHlIhrMwN0XPIjLPs+WGYtiSBWLwhAb0qFtdCmAPsEFCWRx7f8
+hvg/VCg8v7Zeu6nBmNsiz0HLRynAcr45BM0JSGVucnkueDY0wsAUBBMWCgCGBYJq
+yApvBYkFpI+9AwsJBwkQJKIDWq2g3jpHFAAAAAAAHgAgc2FsdEBub3RhdGlvbnMu
+c2VxdW9pYS1wZ3Aub3Jnut2i5sXOVSWVx0gXMinqPcXCywC14BGXQ5z3rups4koD
+FQoIApkBApsBAh4JFiEE9CDRwfZy5MjrhlMSJKIDWq2g3joAAHlUAQDD2NEWdjoK
+n3jJNKI48aPKeZZ80wmAA9adwjE2Sz0+agD+PFI98Df+K99jIS20w7w+ZsXzrZWx
+YI3cBlFKwtz+JwrOMwRqyApvFgkrBgEEAdpHDwEBB0AD6ymfJFyyXfwRYPvVQnF7
+26eGLvdWCsaLz7PYeifRAcLAxQQYFgoBNwWCasgKbwWJBaSPvQkQJKIDWq2g3jpH
+FAAAAAAAHgAgc2FsdEBub3RhdGlvbnMuc2VxdW9pYS1wZ3Aub3JnEMHxlhNIPzLw
+Tqcrof4Xfo7qjwm5iumLTmaUGpl3XioCmwK+oAQZFgoAbwWCasgKbwkQq3BzDy3O
+bItHFAAAAAAAHgAgc2FsdEBub3RhdGlvbnMuc2VxdW9pYS1wZ3Aub3JnHHl4blUp
+uBePqnrLpBCI1KWPYzDPkJ/IYlDlmJCMteYWIQSVH2+bDb1y1i+SxZyrcHMPLc5s
+iwAAXZoBALcob4ntY582bX6UEbyHyo79fWwYoPsQnFn4S8l0sQSzAP4qpyiUgD4v
+gLaT+9+nHDnfO24ODcix4qht9r3hSKhDAxYhBPQg0cH2cuTI64ZTEiSiA1qtoN46
+AAAx5AD8CE4iSFJcPs98JKWu6d/H1xuShNw2xlkkbcoVlgwK/RABAOmZwA4XS5qH
+OVmzJy0rrf41XF5OwiFQTjl/7JCLM+8IzjMEasgKbxYJKwYBBAHaRw8BAQdAqHSE
+2Pe7m9WrTR0cOBI45dmjr/ZXbuEU/n9HQqlZtATCwMUEGBYKATcFgmrICm8FiQWk
+j70JECSiA1qtoN46RxQAAAAAAB4AIHNhbHRAbm90YXRpb25zLnNlcXVvaWEtcGdw
+Lm9yZ++t++a9VyKNAXGtxr7atv2NhIVIZTLQdbz+Fu0W7Q2GApsgvqAEGRYKAG8F
+gmrICm8JEOVT6kw0yVKjRxQAAAAAAB4AIHNhbHRAbm90YXRpb25zLnNlcXVvaWEt
+cGdwLm9yZ5kGCaRKSWcMN1IM04J1U+VTIF8tRmDoL6cQhXxxsRhwFiEEN6SqkfBQ
+ZXHZWAJy5VPqTDTJUqMAAEsWAQCTBYeFLD5B10VYuETAKWYfmi4k4qhl13CLKfz0
+RBox8gD9HXzwxD+AqbVBgTDloCv9iDA5TtZsiO3slWRmciFmwAsWIQT0INHB9nLk
+yOuGUxIkogNaraDeOgAAU84BAMSkOrgFP1MGMZLhXXAdFlMv2ekCMZiz1PJE8vZl
+QvmUAP9SrlBVrEFYqaDOgnTPMLJHGHClIlS0yjKPgn85ZpujDM44BGrICm8SCisG
+AQQBl1UBBQEBB0D4IW9uJHeFR2AA+rzKRmX2DtfU0r9RjkDJUKSVOvnqCgMBCAfC
+wAYEGBYKAHgFgmrICm8FiQWkj70JECSiA1qtoN46RxQAAAAAAB4AIHNhbHRAbm90
+YXRpb25zLnNlcXVvaWEtcGdwLm9yZ8JZ5+exvLNOnH2CSL4VTodNTyioise8y4jL
+n+Szf4G/ApsMFiEE9CDRwfZy5MjrhlMSJKIDWq2g3joAAIc0AQDyoqcwxBQ/TCX3
+Kn3uaViRUBVEsCAiU/zB2yelrWhWVwEA1+DnM28FMdjOMiDBBPTFAq+I6MKmmlfF
+vihlV0LsqgM=
+=EXAw
+-----END PGP PUBLIC KEY BLOCK-----
+</div >
+    </div>
+    <!-- Copy Notification -->
+    <div class="copy-notification" id="notification">Copied to clipboard!</div >
+    <script>
+        function copyText(element) {
+            // Get the text from the clicked element (including href if it's a link)
+            let textToCopy = "";
+            
+            if (element.querySelector('a')) {
+                // If there is an anchor tag, use the URL as the copied text
+                const link = element.querySelector('a');
+                textToCopy = link.getAttribute('href');
+            } else {
+                // Otherwise, just get the inner text
+                textToCopy = element.textContent;
+            }
+            
+            navigator.clipboard.writeText(textToCopy).then(function() {
+                showNotification();
+            }, function(err) {
+                console.error('Could not copy text: ', err);
+            });
+        }
+        function showNotification() {
+            const notification = document.getElementById('notification');
+            notification.classList.add('show');
+            
+            // Hide the notification after 2 seconds
+            setTimeout(function() {
+                notification.classList.remove('show');
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
